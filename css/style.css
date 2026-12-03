@@ -23,3 +23,4 @@ input{width:100%;padding:9px 11px;border:1px solid var(--bd);border-radius:8px;b
 footer{color:var(--mu);font-size:12.5px;margin-top:20px}.mt{font-size:12.5px;color:var(--mu);margin:2px 0 8px}
 
 .an{margin-top:12px;padding:10px 12px;border-left:3px solid var(--ac);background:var(--wa);border-radius:0 8px 8px 0}.an h3{margin:0 0 3px;font-size:13px;letter-spacing:.05em;text-transform:uppercase;color:var(--wt)}.an p{margin:0;font-size:14.5px;color:var(--wt)}.a5 ol{margin:8px 0 0;padding-left:20px}.a5 li{margin:0 0 12px}.a5 li p{margin:2px 0 0;color:var(--mu)}
+.ct a{color:var(--bl);font-weight:600;word-break:break-all}
